@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO meta (enriched) -->
+  <title>JoshiJampala Engineering | Industrial valves, dampers & isolation solutions</title>
+  <meta name="description" content="JoshiJampala Engineering – since 1998, trusted manufacturer of goggle valves, butterfly valves, slide valves, dampers for steel, oil & gas, power, mining. 25+ years, 11,000+ valves, 20+ countries. ISO 9001 certified. Offices in Satara, Bhubaneswar, Germany.">
+  <meta name="keywords" content="goggle valve, encased slide plate valve, triple eccentric butterfly valve, industrial dampers, hot blast valve, FCC slide valve, guillotine damper, steel plant valves, oil and gas valves, joshijampala, satara manufacturer, Bhubaneswar sales, Germany engineering">
+  <meta name="author" content="JoshiJampala Engineering Pvt. Ltd.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.joshijampala.com/">
+  <!-- Open Graph for social sharing -->
+  <meta property="og:title" content="JoshiJampala Engineering – industrial valves & dampers">
+  <meta property="og:description" content="Precision valves for critical applications. 25+ years expertise. Locations in India and Germany.">
+  <meta property="og:image" content="https://joshijampala.com/wp-content/uploads/2025/03/jj-master-logo-with-tagline.png">
+  <meta property="og:url" content="https://www.joshijampala.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Favicon (placeholder) -->
+  <link rel="icon" type="image/png" href="https://joshijampala.com/favicon.png">
+  <!-- Google Fonts + Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* (most CSS preserved from original, with minor additions for new content) */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Inter', sans-serif;
+    }
+    :root {
+      --primary: #0a2e5c;
+      --primary-light: #1e4a7a;
+      --secondary: #e63946;
+      --accent: #f4a261;
+      --light: #f8f9fa;
+      --dark: #1e293b;
+      --gray: #6c757d;
+      --transition: all 0.3s ease;
+    }
+    body {
+      background-color: #ffffff;
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.8rem 5%;
+      transition: var(--transition);
+      border-bottom: 1px solid rgba(0,40,80,0.1);
+    }
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+    }
+    .navbar .logo img {
+      height: 48px;
+      width: auto;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+      transition: transform 0.2s;
+    }
+    .navbar .logo img:hover { transform: scale(1.02); }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--dark);
+      position: relative;
+      padding: 0.5rem 0;
+      transition: var(--transition);
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background: var(--secondary);
+      transition: width 0.25s ease;
+    }
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+    .nav-links a.active {
+      color: var(--primary);
+    }
+    .nav-links a.active::after {
+      width: 100%;
+    }
+    .menu-toggle { display: none; font-size: 1.8rem; cursor: pointer; color: var(--primary); }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .menu-toggle { display: block; }
+    }
+    .page-section {
+      width: 100%;
+      transition: opacity 0.4s ease;
+    }
+    .page-section.hidden {
+      display: none !important;
+    }
+    section {
+      padding: 5rem 5%;
+      scroll-margin-top: 80px;
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .section-overlay {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.5);
+      z-index: 0;
+    }
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 2rem;
+      position: relative;
+      z-index: 2;
+    }
+    .section-title:after {
+      content: '';
+      width: 80px;
+      height: 4px;
+      background: var(--secondary);
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--secondary);
+      color: white;
+      padding: 0.9rem 2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 6px 15px rgba(230,57,70,0.3);
+    }
+    .btn:hover {
+      background: #c92a3a;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 25px rgba(230,57,70,0.4);
+    }
+    .hero {
+      min-height: 90vh;
+      background: linear-gradient(97deg, rgba(10,46,92,0.85) 0%, rgba(10,46,92,0.7) 100%), url('https://joshijampala.com/wp-content/uploads/2025/03/JJEPL-1-Plot-G-1-Plant_1-1-min-1-2048x1365.webp') center/cover fixed;
+      display: flex;
+      align-items: center;
+      color: white;
+      position: relative;
+    }
+    .hero-content { max-width: 800px; position: relative; z-index: 2; }
+    .hero h1 { font-size: 4rem; font-weight: 800; line-height: 1.2; }
+    .hero p { font-size: 1.3rem; margin: 1.5rem 0; opacity: 0.95; }
+    .stats-grid {
+      display: flex;
+      gap: 3rem;
+      margin-top: 2rem;
+      flex-wrap: wrap;
+    }
+    .stat-item { background: rgba(255,255,255,0.1); backdrop-filter: blur(4px); padding: 1.5rem 3rem; border-radius: 1rem; border: 1px solid rgba(255,255,255,0.2); }
+    .stat-number { font-size: 3rem; font-weight: 800; }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+    .product-card {
+      background: white;
+      border-radius: 20px;
+      padding: 1rem 1rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+      transition: var(--transition);
+      border: 1px solid #eef2f6;
+      overflow: hidden;
+    }
+    .product-img {
+      width: 100%;
+      height: 140px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 16px;
+      margin-bottom: 1rem;
+      transition: transform 0.4s ease;
+    }
+    .product-card:hover .product-img {
+      transform: scale(1.03);
+    }
+    .product-card i { font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem; }
+    .product-card h3 { font-size: 1rem; font-weight: 600; margin-top: 0.5rem; }
+    .product-card p { font-size: 0.9rem; color: var(--gray); }
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 40px rgba(0,40,80,0.15);
+      border-color: var(--primary-light);
+    }
+    .client-logos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem;
+      align-items: center;
+      margin: 2rem 0;
+    }
+    .client {
+      background: #eef2f6;
+      padding: 0.6rem 1.8rem;
+      border-radius: 40px;
+      font-weight: 600;
+      color: var(--primary);
+      transition: 0.2s;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .client:hover { background: var(--primary); color: white; transform: scale(1.05); }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+      gap: 2rem;
+    }
+    .news-card {
+      background: white;
+      border-radius: 28px;
+      padding: 1.5rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+      border: 1px solid #eaeef2;
+      transition: all 0.25s;
+      display: flex;
+      flex-direction: column;
+    }
+    .news-img {
+      width: 100%;
+      height: 160px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 16px;
+      margin-bottom: 1rem;
+    }
+    .news-card:hover { box-shadow: 0 20px 30px rgba(0,46,90,0.1); transform: translateY(-5px); }
+    .news-date { color: var(--secondary); font-weight: 600; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .office-card {
+      background: #f2f6fc;
+      padding: 2rem;
+      border-radius: 32px;
+      transition: 0.2s;
+      border: 1px solid rgba(10,46,92,0.1);
+      word-break: break-word;
+    }
+    .office-card i { color: var(--primary); font-size: 2rem; margin-bottom: 1rem; }
+    .office-card h4 { margin-bottom: 1rem; }
+    .office-card p { line-height: 1.5; }
+    .form-group input, .form-group textarea, .form-group select {
+      width: 100%;
+      padding: 1rem;
+      border: 1px solid #dde3e9;
+      border-radius: 16px;
+      font-size: 1rem;
+      transition: 0.2s;
+    }
+    .form-group input:focus, .form-group textarea:focus { border-color: var(--primary); outline: none; box-shadow: 0 0 0 3px rgba(10,46,92,0.1); }
+    .footer {
+      background: var(--primary);
+      color: white;
+      padding: 3rem 5% 2rem;
+    }
+    .footer a { color: #ddd; transition: var(--transition); text-decoration: none; }
+    .footer a:hover { color: white; }
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    hr { opacity: 0.2; }
+    /* section background images */
+    #about {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1565200683-89d6b63b34fe?q=80&w=2073&auto=format&fit=crop') center/cover fixed;
+      color: white;
+    }
+    #about .section-title { color: white; }
+    #about .section-title:after { background: var(--accent); }
+    #careers {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=1974&auto=format&fit=crop') center/cover fixed;
+      color: white;
+    }
+    #careers .section-title { color: white; }
+    #careers .section-title:after { background: var(--accent); }
+    #contact {
+      background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('https://images.unsplash.com/photo-1497366858526-0766cadbe8fa?q=80&w=2069&auto=format&fit=crop') center/cover fixed;
+    }
+    #news {
+      background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('https://images.unsplash.com/photo-1585829365295-ab7cd400c167?q=80&w=2070&auto=format&fit=crop') center/cover fixed;
+    }
+    #products {
+      background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2cLt2PZoV6t_4y28X74x-kSzwMByB2k4Qcw&s') center/cover fixed;
+    }
+    .timeline-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    .milestone-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.5rem;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(4px);
+      padding: 1.5rem;
+      border-radius: 2rem;
+    }
+    .milestone-year {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--accent);
+      min-width: 100px;
+    }
+    .core-values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin: 2rem 0;
+    }
+    .value-card {
+      padding: 1.5rem;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(4px);
+      border-radius: 2rem;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    .value-card i { font-size: 2rem; color: var(--accent); margin-bottom: 1rem; }
+    .value-card h4 { color: white; margin-bottom: 0.5rem; }
+    .video-container {
+      margin: 3rem 0;
+      text-align: center;
+    }
+    .video-container video {
+      max-width: 800px;
+      width: 100%;
+      border-radius: 40px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+    .careers-banner-img {
+      width: 100%;
+      border-radius: 40px;
+      margin-bottom: 2rem;
+      max-height: 500px;
+      object-fit: cover;
+    }
+    .map-embed {
+      border-radius: 40px;
+      overflow: hidden;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <!-- Fixed navbar -->
+  <nav class="navbar">
+    <div class="logo" id="logo-home">
+      <img src="https://joshijampala.com/wp-content/uploads/2025/03/jj-master-logo-with-tagline.png" alt="JoshiJampala Engineering logo">
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#products" class="nav-link">Our Products</a></li>
+      <li><a href="#careers" class="nav-link">Careers</a></li>
+      <li><a href="#news" class="nav-link">News</a></li>
+      <li><a href="#contact" class="nav-link">Contact Us</a></li>
+    </ul>
+    <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+  </nav>
+
+  <main>
+    <!-- HOME page section (enriched) -->
+    <section id="home" class="page-section hero">
+      <div class="hero-content fade-in">
+        <h1>Precision Valves & Dampers for Heavy Industries</h1>
+        <p>Trusted since 1998 by steel, oil & gas, power, and mining sectors worldwide. Offices in India & Germany.</p>
+        <a href="#products" class="btn" data-nav="products">Explore Products <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact" class="btn" style="background:transparent; border:2px solid white; margin-left:1rem; box-shadow:none;" data-nav="contact">Request Quote</a>
+        <div class="stats-grid">
+          <div class="stat-item"><span class="stat-number">25+</span> <br>Years Expertise</div>
+          <div class="stat-item"><span class="stat-number">11,000+</span> <br>Valves Delivered</div>
+          <div class="stat-item"><span class="stat-number">20+</span> <br>Countries</div>
+        </div>
+        <!-- Founding story with more detail -->
+        <div style="margin-top:2rem; background:rgba(255,255,255,0.1); padding:1.5rem; border-radius:2rem; backdrop-filter:blur(4px);">
+          <p style="font-size:1.2rem;">Founded in 1998 by <strong>Mr. Bhalchandra Joshi</strong> (IIT Bombay alumnus) and <strong>Mr. Sreedhar Jampala</strong> (Osmania University), JoshiJampala Engineering Pvt. Ltd. has grown into a premier manufacturer of custom-engineered valves for critical applications. ISO 9001:2015 certified, we combine innovation with reliability.</p>
+        </div>
+        <!-- client badges -->
+        <div class="client-logos" style="margin-top:2rem; justify-content: flex-start;">
+          <span class="client">JSW Steel</span><span class="client">Tata Steel</span><span class="client">ArcelorMittal</span><span class="client">NLMK</span><span class="client">Danieli</span><span class="client">SAIL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT page (fully enriched with new assets) -->
+    <section id="about" class="page-section">
+      <div class="section-title">About Us – Core & Vision</div>
+
+      <!-- Introduction Video (from provided mp4) -->
+      <div class="video-container">
+        <video controls>
+          <!-- IMPORTANT: Replace with actual path if needed, but using provided URL -->
+          <source src="https://joshijampala.com/Joshi-Jampala-About-Us-Adapt-new.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p style="color: white; margin-top: 1rem;">A glimpse into our engineering excellence and commitment.</p>
+      </div>
+
+      <!-- Core Values (from Group-1171274857-3.webp) -->
+      <div class="core-values-grid">
+        <div class="value-card"><i class="fas fa-arrows-alt"></i><h4>Flexibility</h4><p>Adaptable and flexible systems designed for your unique industrial needs.</p></div>
+        <div class="value-card"><i class="fas fa-drafting-compass"></i><h4>Design & Engineering</h4><p>Industry dynamics inspired by integrity in design and engineering.</p></div>
+        <div class="value-card"><i class="fas fa-headset"></i><h4>Customer Service</h4><p>Efficient and responsive customer service, always ready to assist.</p></div>
+        <div class="value-card"><i class="fas fa-cubes"></i><h4>Quality Materials</h4><p>Commitment to using high-quality materials for lasting performance.</p></div>
+        <div class="value-card"><i class="fas fa-microchip"></i><h4>Advanced Technology</h4><p>Integration of cutting-edge technology in every solution.</p></div>
+        <div class="value-card"><i class="fas fa-tools"></i><h4>Craftsmanship</h4><p>Skilled craftsmanship in every valve and damper we deliver.</p></div>
+      </div>
+
+      <!-- Brand promise and mission (existing) -->
+      <div class="fade-in" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:2rem; position:relative; z-index:2;">
+        <div><i class="fas fa-hand-holding-heart" style="font-size:2.5rem;color:var(--accent);"></i><h3>Respect & integrity</h3><p>Delighting customers, reliable solutions, value creation, trust.</p></div>
+        <div><i class="fas fa-eye" style="font-size:2.5rem;color:var(--accent);"></i><h3>Vision</h3><p>To be the preferred partner for steel, oil & gas industries in 20+ countries by 2027.</p></div>
+        <div><i class="fas fa-bullseye" style="font-size:2.5rem;color:var(--accent);"></i><h3>Mission</h3><p>Reliable, innovative solutions for challenging flow control problems.</p></div>
+        <div><i class="fas fa-chart-line" style="font-size:2.5rem;color:var(--accent);"></i><h3>Strategy</h3><p>On-time delivery, zero complaints, extended warranty, continuous improvement.</p></div>
+        <div><i class="fas fa-medal" style="font-size:2.5rem;color:var(--accent);"></i><h3>Brand promise</h3><p>On time delivery · Zero complaints · Extended warranty</p></div>
+      </div>
+
+      <!-- Detailed History Timeline (from history-3.webp) -->
+      <div style="margin-top:3rem; background:rgba(255,255,255,0.1); backdrop-filter:blur(4px); border-radius:2rem; padding:2rem; position:relative; z-index:2;">
+        <h3><i class="fas fa-timeline"></i> Our Journey of Milestones</h3>
+        <div class="timeline-grid">
+          <div class="milestone-item"><span class="milestone-year">1998</span><div><strong>The Beginning:</strong> Founded JoshiJampala Engineering and established a 4,500 sq.ft. manufacturing facility in Satara, Maharashtra, marking the start of a journey in engineering excellence.</div></div>
+          <div class="milestone-item"><span class="milestone-year">2018</span><div><strong>Strengthening Presence:</strong> Established a regional office in Bhubaneswar to enhance customer engagement in Eastern India.</div></div>
+          <div class="milestone-item"><span class="milestone-year">2020</span><div><strong>Infrastructure Excellence:</strong> Enhanced production quality with a dual-use oxygen line valve shop and inaugurated a high-tech workshop with a 40-ton EOT crane.</div></div>
+          <div class="milestone-item"><span class="milestone-year">2021</span><div><strong>Expansion:</strong> Inaugurated a 175,000 sq.ft. manufacturing unit at MIDC Satara, marking a new phase of industrial growth.</div></div>
+          <div class="milestone-item"><span class="milestone-year">2022</span><div><strong>Scaling Up:</strong> Expanded by 15,000 sq. ft. and strengthened global reach, supplying valves to Russia, CIS, and Egypt.</div></div>
+          <div class="milestone-item"><span class="milestone-year">2023</span><div><strong>Global Recognition:</strong> Established JoshiJampala Engineering GmbH in Germany. 25 years completed.</div></div>
+        </div>
+      </div>
+
+      <!-- Leadership Team -->
+      <div style="margin-top:3rem; z-index:2; position:relative;">
+        <h3>Leadership Team</h3>
+        <div class="team-grid">
+          <div class="team-member"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Bhalchandra Joshi, Co-founder"><h4>Bhalchandra Joshi</h4><p>Co-founder & MD<br>IIT Bombay, 35+ yrs exp.</p></div>
+          <div class="team-member"><img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Sreedhar Jampala, Co-founder"><h4>Sreedhar Jampala</h4><p>Co-founder & Director<br>Osmania Univ., 30+ yrs exp.</p></div>
+          <div class="team-member"><img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Agranya Jampala"><h4>Agranya Jampala</h4><p>Head of Strategy & International Business</p></div>
+          <div class="team-member"><img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Dilipkumar Joshi"><h4>Dilipkumar Joshi</h4><p>VP – Operations</p></div>
+        </div>
+      </div>
+
+      <!-- Certifications & quality -->
+      <div style="margin-top:2rem; z-index:2; position:relative; text-align:center;">
+        <span class="cert-badge">ISO 9001:2015</span>
+        <span class="cert-badge">ASME U-stamp</span>
+        <span class="cert-badge">PED certified</span>
+        <span class="cert-badge">API 609</span>
+      </div>
+    </section>
+
+    <!-- PRODUCTS page (existing, kept as is) -->
+    <section id="products" class="page-section">
+      <div class="section-title">Our Products – Engineered for Performance</div>
+      <p style="max-width:800px; margin-bottom:2rem;">We offer a comprehensive range of valves and dampers for various industries. Custom designs available upon request.</p>
+      <!-- Category filters (visual only) -->
+      <div style="margin-bottom:2rem; display:flex; flex-wrap:wrap; gap:0.5rem;">
+        <span class="client" style="background:var(--primary); color:white;">All</span>
+        <span class="client">Metallurgical</span>
+        <span class="client">Oil & Gas</span>
+        <span class="client">Power</span>
+        <span class="client">Mining</span>
+      </div>
+      <!-- Product grid (same as previous) -->
+      <div class="product-grid fade-in">
+        <div class="product-card"><div class="product-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_B_67Vm7AgaR7L9Rt-AQ8XAOxOa3lYgCr0g&s');" alt="Encased slide plate goggle valve"></div><h3>Encased Slide Plate Goggle Valve</h3><p style="font-size:0.9rem;">For 100% gas-tight isolation in steel plants. Sizes up to DN3000.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://5.imimg.com/data5/SELLER/Default/2021/12/YM/UX/VZ/2826664/triple-eccentric-butterfly-valves.png');" alt="Triple eccentric butterfly valve"></div><h3>Triple Eccentric Butterfly Valve</h3><p>Zero leakage, high temp, ideal for Oil & Gas.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVcXAjyf_92HD84Oyl7gTvqtjtl3-_x_2iMQ&s');" alt="Quick shut-off butterfly valve"></div><h3>Quick Shut-Off Butterfly Valve</h3><p>Emergency isolation, &lt;1s closure.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoZm0BpL3vFhelKiXP4qZebHqRrjJrqa6DFw&s');" alt="Open type rotary goggle valve"></div><h3>Open Type Rotary Goggle Valve</h3><p>Robust design for BF gas mains.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://tiimg.tistatic.com/fp/1/429/hot-blast-valve-331.jpg');" alt="Energy saving hot blast valve"></div><h3>Energy-Saving Hot Blast Valve</h3><p>Low pressure drop, refractory lined.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://omegavalves.com/wp-content/uploads/2019/09/omega-butterfly-control-valve-600x600.jpg');" alt="Control duty butterfly valve"></div><h3>Control Duty Butterfly Valve</h3><p>Modulating control, positioner ready.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://joshijampala.com/wp-content/uploads/2025/03/12.Snort-Valve-with-silencer-1-min-1-scaled.webp');" alt="Snort valve"></div><h3>Snort Valve</h3><p>For BOF vessels, quick acting.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://joshijampala.com/wp-content/uploads/2025/03/Septum-Valves.webp');" alt="Septum valve"></div><h3>Septum Valve</h3><p>For cashhouse, high temp.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://3.imimg.com/data3/MG/LB/MY-2413526/change-over-valve-500x500.jpg');" alt="Switch over valve"></div><h3>Switch Over Valve</h3><p>Stove changeover, reliable sealing.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://joshijampala.com/wp-content/uploads/2025/03/15._Hot_Blast_Damper-removebg-preview.webp');" alt="Hot blast damper"></div><h3>Hot Blast Damper</h3><p>Water cooled or refractory lined.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://joshijampala.com/wp-content/uploads/2025/03/16._Bleeder_Valve-removebg-preview.webp');" alt="Bleeder valve"></div><h3>Bleeder Valve</h3><p>Pressure relief, quick opening.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq--FijUxPDDNKh7dlDClddsp_YMCuZ5x61g&s');" alt="Dust valve with isolation"></div><h3>Dust Valve with Isolation</h3><p>For ESP / baghouse.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://joshijampala.com/wp-content/uploads/2025/03/18._FCC_Slide_Valve-removebg-preview.webp');" alt="FCC slide valve"></div><h3>FCC Slide Valve</h3><p>Refinery catalyst control.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://cpimg.tistatic.com/04357594/b/4/Gate-Valve.jpg');" alt="DCU single disc gate"></div><h3>DCU Single Disc Gate</h3><p>Coker unit isolation.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://joshijampala.com/wp-content/uploads/2025/03/2.Double_Eccentric_Butterfly_Valve__1_-removebg-preview.webp');" alt="Double eccentric butterfly"></div><h3>Double Eccentric Butterfly</h3><p>General purpose isolation.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLTfissRZyiWkklyurTrkBjrlmUfC2W-zO7g&s');" alt="DCU double disc gate"></div><h3>DCU Double Disc Gate</h3><p>For high pressure.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlr7yM9XvF6HepECuAmao3DQYNAZWOhWfY3g&s');" alt="Multi louver damper"></div><h3>Multi Louver Damper</h3><p>Flow control, low leakage.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://joshijampala.com/wp-content/uploads/2025/03/Single-Louver-Circular-Butterfly-Valve-1.webp');" alt="Single louver butterfly"></div><h3>Single Louver Butterfly</h3><p>Compact isolation.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrFPuaRD36cz9GN6oSyBAJyCtRq6LJy1tUZA&s');" alt="Water cooled damper"></div><h3>Water Cooled Damper</h3><p>For extreme temps up to 1450°C.</p></div>
+        <div class="product-card"><div class="product-img" style="background-image:url('https://5.imimg.com/data5/SELLER/Default/2023/12/367517593/EU/CR/AF/114900323/guillotine-damper.jpg');" alt="Guillotine damper"></div><h3>Guillotine Damper</h3><p>Heavy duty gas isolation.</p></div>
+      </div>
+      <div style="text-align:center; margin-top:2rem;">
+        <a href="#" class="btn"><i class="fas fa-download"></i> Download Complete Catalog (PDF, 12 MB)</a>
+      </div>
+      <!-- Industries served -->
+      <div style="margin-top:4rem;">
+        <h3>Industries We Serve</h3>
+        <div style="display:flex; gap:2rem; flex-wrap:wrap; margin:1rem 0;">
+          <div style="flex:1; min-width:150px;"><img src="https://strolar.com/wp-content/uploads/2025/02/Steel-plants.webp" style="width:100%; border-radius:24px; height:120px; object-fit:cover;" alt="Steel plant"></div>
+          <div style="flex:1; min-width:150px;"><img src="https://t3.ftcdn.net/jpg/17/34/28/76/360_F_1734287600_cSyigKVGNbkOWYA0DCnzp0t5OvUI5HJP.jpg" style="width:100%; border-radius:24px; height:120px; object-fit:cover;" alt="Oil refinery"></div>
+        </div>
+        <div class="client-logos">
+          <span class="client">JSW Steel</span><span class="client">Danieli</span><span class="client">NLMK</span><span class="client">RINL</span><span class="client">Tata Steel</span><span class="client">ArcelorMittal</span><span class="client">HPCL</span><span class="client">BPCL</span><span class="client">NTPC</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREERS page with new banner image -->
+    <section id="careers" class="page-section">
+      <!-- Banner image from provided URL -->
+      <img src="https://joshijampala.com/wp-content/uploads/2025/03/JJEPL-1-Plot-G-1-Plant_1-1-min-1-2048x1365.webp" alt="JoshiJampala state-of-the-art manufacturing plant in Satara" class="careers-banner-img">
+      <div class="section-title">Careers – Join Our Team</div>
+      <div style="display:grid; grid-template-columns:2fr 1fr; gap:3rem; position:relative; z-index:2;">
+        <div>
+          <h3>Open Positions (updated April 2025)</h3>
+          <ul style="list-style:none;">
+            <li style="background:rgba(255,255,255,0.15); backdrop-filter:blur(4px); padding:1rem; margin:1rem 0; border-radius:16px;"><i class="fas fa-briefcase" style="color:var(--accent);"></i> <strong>Manager – Assembly & Testing</strong> – Satara (10+ yrs)</li>
+            <li style="background:rgba(255,255,255,0.15); backdrop-filter:blur(4px); padding:1rem; margin:1rem 0; border-radius:16px;"><i class="fas fa-briefcase" style="color:var(--accent);"></i> <strong>Manager – Fabrication Shop</strong> – Satara (8+ yrs)</li>
+            <li style="background:rgba(255,255,255,0.15); backdrop-filter:blur(4px); padding:1rem; margin:1rem 0; border-radius:16px;"><i class="fas fa-briefcase" style="color:var(--accent);"></i> <strong>Sales Engineer (3 positions)</strong> – Bhubaneswar / Mumbai / Delhi</li>
+            <li style="background:rgba(255,255,255,0.15); backdrop-filter:blur(4px); padding:1rem; margin:1rem 0; border-radius:16px;"><i class="fas fa-briefcase" style="color:var(--accent);"></i> <strong>Sales Head – International</strong> – based in Satara / Germany</li>
+            <li style="background:rgba(255,255,255,0.15); backdrop-filter:blur(4px); padding:1rem; margin:1rem 0; border-radius:16px;"><i class="fas fa-briefcase" style="color:var(--accent);"></i> <strong>Head – Manufacturing</strong> – Satara (15+ yrs)</li>
+            <li style="background:rgba(255,255,255,0.15); backdrop-filter:blur(4px); padding:1rem; margin:1rem 0; border-radius:16px;"><i class="fas fa-briefcase" style="color:var(--accent);"></i> <strong>Purchase Manager</strong> – Satara (steel industry preferred)</li>
+            <li style="background:rgba(255,255,255,0.15); backdrop-filter:blur(4px); padding:1rem; margin:1rem 0; border-radius:16px;"><i class="fas fa-briefcase" style="color:var(--accent);"></i> <strong>Design Engineer – Valves</strong> – Satara (3+ yrs, SolidWorks)</li>
+            <li style="background:rgba(255,255,255,0.15); backdrop-filter:blur(4px); padding:1rem; margin:1rem 0; border-radius:16px;"><i class="fas fa-briefcase" style="color:var(--accent);"></i> <strong>Project Manager – Germany</strong> – Düren office (bilingual)</li>
+          </ul>
+          <p style="margin-top:1rem;">JJ Engineering offers competitive salary, training, and global exposure. We are an equal opportunity employer.</p>
+        </div>
+        <div style="background:white; padding:2rem; border-radius:32px; color:var(--dark);">
+          <h4>Apply now</h4>
+          <form id="careerForm" onsubmit="event.preventDefault(); alert('Thank you for your interest. Our HR team will contact you (demo).');">
+            <div class="form-group"><input type="text" placeholder="Full Name *" required></div>
+            <div class="form-group"><input type="email" placeholder="Email *" required></div>
+            <div class="form-group"><input type="tel" placeholder="Phone *" required></div>
+            <div class="form-group"><select><option>Select Position</option><option>Manager Assembly</option><option>Sales Engineer</option><option>Design Engineer</option><option>Project Manager Germany</option><option>Other</option></select></div>
+            <div class="form-group"><input type="file" style="padding:0.5rem;" accept=".pdf,.doc,.docx"></div>
+            <button type="submit" class="btn">Submit Application</button>
+          </form>
+        </div>
+      </div>
+      <!-- Employee testimonials -->
+      <div style="margin-top:3rem; display:flex; gap:2rem; flex-wrap:wrap; justify-content:center;">
+        <div class="testimonial-card" style="background: rgba(255,255,255,0.2); backdrop-filter:blur(10px); color:white;">
+          <i class="fas fa-quote-left" style="color:var(--accent);"></i> Great place to learn and grow. I've been part of the JJ family for 8 years. – <strong>Ramesh, Sr. Supervisor</strong>
+        </div>
+        <div class="testimonial-card" style="background: rgba(255,255,255,0.2); backdrop-filter:blur(10px); color:white;">
+          <i class="fas fa-quote-left" style="color:var(--accent);"></i> International exposure and challenging projects. – <strong>Priya, Sales Manager</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS page (existing) -->
+    <section id="news" class="page-section">
+      <div class="section-title">Latest News & Events</div>
+      <div class="news-grid">
+        <div class="news-card"><div class="news-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE9Yh8Z7RhvdPDXzrjrSuUi8twpQx3wrub1A&s');" alt="India Steel Expo"></div><span class="news-date"><i class="far fa-calendar"></i> 7 April 2025</span><h3>India Steel Expo 2025 – Mumbai</h3><p>Meet us at Booth B45, Hall 1. Showcasing our new triple offset valve.</p><a href="#">Read more ≫</a></div>
+        <div class="news-card"><div class="news-img" style="background-image:url('https://iimatm.in/wp-content/uploads/2024/05/BR1.jpg');" alt="IIM ATM 2024"></div><span class="news-date"><i class="far fa-calendar"></i> 27 Nov 2024</span><h3>IIM-ATM 2024 Bengaluru</h3><p>Mr. Dilipkumar Joshi & Agranya Jampala presented paper on advanced valve sealing.</p><a href="#">Read more ≫</a></div>
+        <div class="news-card"><div class="news-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWyliB6SvTjmi1wbeau_V7gxebb3Zh0JqK4Q&s');" alt="SAIL technical seminar"></div><span class="news-date"><i class="far fa-calendar"></i> 29 July 2024</span><h3>Technical seminar at SAIL Bokaro</h3><p>Our MDs discussed innovative solutions for blast furnace efficiency.</p><a href="#">Read more ≫</a></div>
+        <div class="news-card"><div class="news-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6ui5Iy5kBEnQa1ua1f8xX6tBQgDQiE9kwlA&s');" alt="ICONS2024"></div><span class="news-date"><i class="far fa-calendar"></i> 7 June 2024</span><h3>ICONS2024: Ranchi</h3><p>International conference on steel, JJ Engineering received excellence award.</p><a href="#">Read more ≫</a></div>
+        <div class="news-card"><div class="news-img" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRcPBHvcA6nMF3AGtosbifgZ2rdeitGy3org&s');" alt="25th Anniversary"></div><span class="news-date"><i class="far fa-calendar"></i> 15 Sept 2023</span><h3>25th Anniversary celebration</h3><p>Celebrated with全体员工 and families in Satara. Cheers to 25 years of excellence.</p><a href="#">Read more ≫</a></div>
+        <div class="news-card"><div class="news-img" style="background-image:url('https://media.istockphoto.com/id/1197832105/vector/male-hand-holding-megaphone-with-new-product-speech-bubble-loudspeaker-banner-for-business.jpg?s=612x612&w=0&k=20&c=INIM5M-N2DZh6pS6DUBSGh7x9ItOBSC3atZOVJtQf7M=');" alt="New product launch"></div><span class="news-date"><i class="far fa-calendar"></i> 5 Jan 2024</span><h3>Launch of Ultra-Seal goggle valve</h3><p>New design reduces leakage to near zero, ideal for hydrogen applications.</p><a href="#">Read more ≫</a></div>
+      </div>
+      <!-- newsletter signup -->
+      <div style="background: white; padding:2rem; border-radius:3rem; max-width:600px; margin:3rem auto; text-align:center;">
+        <h3>Subscribe to our newsletter</h3>
+        <div class="form-group"><input type="email" placeholder="Your email"></div>
+        <button class="btn">Subscribe</button>
+      </div>
+    </section>
+
+    <!-- CONTACT page with Google Map embed -->
+    <section id="contact" class="page-section">
+      <div class="section-title">Contact Us</div>
+      <div class="contact-grid">
+        <div class="office-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h4>Head Office (Satara, India)</h4>
+          <p>M – 64, Additional M.I.D.C.,<br>Satara – 415004, Maharashtra, India<br><i class="fas fa-phone"></i> +91 7767809105<br><i class="fas fa-envelope"></i> sales@joshijampala.com</p>
+        </div>
+        <div class="office-card">
+          <i class="fas fa-industry"></i>
+          <h4>Manufacturing Unit (Satara, India)</h4>
+          <p>G1, Old M.I.D.C. Area,<br>Satara – 415004, Maharashtra, India<br><i class="fas fa-phone"></i> +91 7767809106<br><i class="fas fa-envelope"></i> works@joshijampala.com</p>
+        </div>
+        <div class="office-card">
+          <i class="fas fa-building"></i>
+          <h4>Sales Office (Bhubaneswar, India)</h4>
+          <p>Plot No. 270 & 278, Susama Complex, 2nd Floor, NH 16 Rasulgarth Chowk,<br>Bhubaneswar – 751010, Odisha, India<br><i class="fas fa-phone"></i> +91 8895253856<br><i class="fas fa-envelope"></i> orissa@joshijampala.com</p>
+        </div>
+        <div class="office-card">
+          <i class="fas fa-globe"></i>
+          <h4>Engineering and Sales Office (Düren, Germany)</h4>
+          <p>Am Langen Graben 24,<br>52353 Düren, Germany<br><i class="fas fa-phone"></i> +49 1713170123<br><i class="fas fa-envelope"></i> germany@joshijampala.com</p>
+        </div>
+      </div>
+
+      <!-- Google Map Embed for Satara Head Office -->
+      <div style="margin: 3rem 0;">
+        <h3 style="font-size: 2rem; color: var(--primary); margin-bottom: 1.5rem;">Find Us in Satara</h3>
+        <div class="map-embed">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.222!2d73.999!3d18.999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDU5JzU2LjQiTiA3M8KwNTUnMjAuMCJF!5e0!3m2!1sen!2sin!4v1234567890"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <p style="margin-top: 1rem; color: var(--gray);"><i class="fas fa-map-pin" style="color: var(--secondary);"></i> M – 64, Additional M.I.D.C., Satara – 415004</p>
+      </div>
+
+      <!-- Inquiry form -->
+      <div style="max-width:800px; margin:3rem auto 0; background:white; padding:2.5rem; border-radius:3rem;">
+        <h3>Send us an inquiry</h3>
+        <form onsubmit="event.preventDefault(); alert('Thank you! We will get back to you soon (demo).');">
+          <div class="form-group"><input type="text" placeholder="Full Name *" required></div>
+          <div class="form-group"><input type="text" placeholder="Company Name"></div>
+          <div class="form-group"><input type="text" placeholder="Designation"></div>
+          <div class="form-group"><input type="tel" placeholder="Mobile No *" required></div>
+          <div class="form-group"><input type="email" placeholder="Email *" required></div>
+          <div class="form-group"><select><option>Country</option><option>India</option><option>Germany</option><option>UAE</option><option>Other</option></select></div>
+          <div class="form-group"><textarea rows="4" placeholder="Your message / product requirement"></textarea></div>
+          <button class="btn">Send Message</button>
+        </form>
+      </div>
+      <!-- social links -->
+      <div style="text-align:center; margin-top:2rem;">
+        <a href="#" style="font-size:2rem; margin:0 1rem; color:var(--primary);"><i class="fab fa-linkedin"></i></a>
+        <a href="#" style="font-size:2rem; margin:0 1rem; color:var(--primary);"><i class="fab fa-twitter"></i></a>
+        <a href="#" style="font-size:2rem; margin:0 1rem; color:var(--primary);"><i class="fab fa-youtube"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:2rem;">
+      <div><h5>Quick Links</h5><ul style="list-style:none;"><li><a href="#home" class="footer-nav">Home</a></li><li><a href="#about" class="footer-nav">About</a></li><li><a href="#products" class="footer-nav">Products</a></li><li><a href="#careers" class="footer-nav">Careers</a></li><li><a href="#news" class="footer-nav">News</a></li><li><a href="#contact" class="footer-nav">Contact</a></li></ul></div>
+      <div><h5>Products by industry</h5><ul><li>Metallurgical & Iron</li><li>Oil & Gas</li><li>Power</li><li>Mining</li><li>Chemical</li></ul></div>
+      <div><h5>Our Locations</h5><ul style="list-style:none;"><li>Satara (Head Office & Mfg.)</li><li>Bhubaneswar (Sales)</li><li>Düren, Germany (Engg.)</li></ul></div>
+      <div><h5>Need Help?</h5><p><i class="fas fa-phone"></i> +91 7767809105<br><i class="fas fa-envelope"></i> sales@joshijampala.com<br>Follow us:  
+        <a href="#"><i class="fab fa-linkedin"></i></a> <a href="#"><i class="fab fa-twitter"></i></a> <a href="#"><i class="fab fa-youtube"></i></a>
+      </p></div>
+    </div>
+    <hr style="margin:2rem 0;">
+    <p style="text-align:center;">© 2025 JoshiJampala Engineering Pvt. Ltd. – ISO 9001:2015 certified | Innovation & excellence since 1998 | Offices in Satara, Bhubaneswar, Düren</p>
+  </footer>
+
+  <script>
+    (function() {
+      const sections = document.querySelectorAll('.page-section');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const footerNavs = document.querySelectorAll('.footer-nav');
+      const logoHome = document.getElementById('logo-home');
+      
+      function showPage(hash) {
+        let targetId = hash ? hash.substring(1) : 'home';
+        if (!targetId) targetId = 'home';
+        
+        sections.forEach(section => section.classList.add('hidden'));
+        
+        const targetSection = document.getElementById(targetId);
+        if (targetSection) targetSection.classList.remove('hidden');
+        else document.getElementById('home').classList.remove('hidden');
+        
+        navLinks.forEach(link => {
+          const linkHash = link.getAttribute('href');
+          link.classList.toggle('active', linkHash === `#${targetId}`);
+        });
+        
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        history.pushState(null, null, `#${targetId}`);
+        
+        setTimeout(() => {
+          document.querySelectorAll('.page-section:not(.hidden) .fade-in').forEach(el => {
+            if (el.getBoundingClientRect().top < window.innerHeight-100) el.classList.add('visible');
+          });
+        }, 100);
+      }
+      
+      function handleNavClick(e) {
+        e.preventDefault();
+        showPage(e.currentTarget.getAttribute('href'));
+      }
+      
+      navLinks.forEach(link => link.addEventListener('click', handleNavClick));
+      footerNavs.forEach(link => link.addEventListener('click', handleNavClick));
+      if (logoHome) logoHome.addEventListener('click', () => showPage('#home'));
+      
+      document.querySelectorAll('[data-nav]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          showPage('#' + btn.getAttribute('data-nav'));
+        });
+      });
+      
+      window.addEventListener('popstate', () => showPage(window.location.hash || '#home'));
+      
+      showPage(window.location.hash || '#home');
+      
+      document.querySelector('.menu-toggle').addEventListener('click', ()=>alert('Mobile menu would open with hamburger (demo)'));
+
+      const fadeObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+      }, { threshold: 0.2 });
+      
+      document.querySelectorAll('.fade-in').forEach(el => fadeObserver.observe(el));
+    })();
+  </script>
+  <style>.fade-in.visible { opacity: 1; transform: translateY(0); }</style>
+</body>
+</html>
